@@ -1,50 +1,48 @@
-=<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=<h3>, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <style>
-        body{
-            border: 2px solid black;
-            padding: 20px;
-        }
-        h4{
-            background-color: black;
-            color: white;
-            display: inline;
-        }
-        nav{
-            background-color: black;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        a{
-            color: white;
-            text-decoration: none;
-        }
-        .ECE{
-            display: flex;
-            gap: 20px;
-        }
-    </style>
 </head>
 <body>
-    <nav>
-        <h4>Shop Ease</h4>
-        <div class="ECE">
-        <a href="Exp09.html">Home</a>
-        <a href="#">Product</a>
-        <a href="#">Categories</a>
-        <a href="#">Deals</a>
-        <a href="#">📞Contact</a></div>
-        <div class="EC">
-            <a href="#">🛒Cart</a>
-            <a href="#">Login</a>
-        </div>
-    </nav>
-    <h3>Welcome To Shop Ease!🙏🙏😊</h3>
-    <p>Your One Step Destination .All Shopping Needs.</p>
+        <h2 align="center">Global Daily News</h2>
+    <h3 align="center">Your Trusted Source for Latest Updates</h3>
+    <hr>
+    <p align="center">
+        <a href="#">World</a>|
+        <a href="#">sports</a>|
+        <a href="#">Entertainment</a>|
+        <a href="#">Podcast</a>|
+        <a href="#">contact</a>
+
+    </p>
+    <hr>
+
+
+    <h4>World News</h4>
+    <p>Today's top headline:Global leadres meet to discuss climat change initiatives.</p>
+    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/BBC_World_News_2019.svg/250px-BBC_World_News_2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" width="400" height="300">
+    <br>
+    <a href="https://www.bbc.com/sport">Read more on BBC</a>
+    <h1>Sports Update</h1>
+
+    <p>Highlights of yestaday's foolball match with thrilling last-minute goles!</p>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/jWBB42HhsGU?si=tCWjGfJU3m4PNQ7d" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>"
+    <h1>Entertainment Buzz</h1>
+    <p>New movie trailer released today. Fans are excited!</p>
+
+    <video width="400"controls>
+        <source src="trailer.mp4" type="video/mp4">
+        
+    </video>
+    <h1>News Podcast</h1>
+    <p>Listen to today's headline</p>
+
+    <audio controls>
+    <source src="news.mp3" type="audio/mpeg" width="400 height=">
+    </audio>
+</body>
+</html>
 </body>
 </html>
