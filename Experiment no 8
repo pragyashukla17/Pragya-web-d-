@@ -1,36 +1,127 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Student Profile Cards</title>
+    <style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.container {
+    width: 80%;
+    min-height: 200px;
+    border: 2px solid black;
+    padding: 12px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Student Profile Card */
+.profile-card {
+    width: 210px;
+    height: 165px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Circular Initials */
+.profile-circle {
+    width: 60px;
+    height: 60px;
+    background-color: #087cf0;
+    color: white;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Student Name */
+.profile-card h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #222;
+}
+
+/* Student Details */
+.profile-card p {
+    font-size: 11px;
+    color: #666;
+    margin: 2px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+    .container {
+        flex-direction: column;
+        width: 90%;
+        padding: 20px;
+    }
+}
+</style>
 </head>
 <body>
-   <form align="center">
-    <h1>Hotel Booking Form</h1>
-    <label for="name">Full Name</label>
-    <input type="text" id="name"  placeholder="Enter Your Full Name"required><br>
-    <label for="email">Email</label>
-    <input type="email" id="email" placeholder="Enter your Email" required><br>
-    <label for="contact">Phone No</label>
-    <input type="tel" id="contact" placeholder="Enter Your Contact No" required><br>
-    <label for="checkin">Check In Date</label>
-    <input type="date" id="checkin"><br>
-      <label for="checkout">Check Out Date</label>
-    <input type="date" id="checkout"><br>
-<label for="room">Room Type</label>
-<select id="room">
-    <option>Select Room Type </option>
-    <option>Single Bed Room</option>
-    <option>Double Bed Room</option>
-    <option>Deluxe Room</option>
-</select><br>
-<label for="guest">Number of Guest</label>
-<input type="number"  id="guest"><br>
-<label for="request">Special Request</label>
-<textarea id="request"></textarea><br>
-<input type="button" value="Book Now">
-<input type="button" value=" Clear Now">
-</form> 
+
+    <div class="container">
+
+        <div class="profile-card">
+            <div class="profile-circle">JK</div>
+            <h3>Jeet Kumar</h3>
+            <p>B.Tech - CSE</p>
+            <p>Roll No: 21CS1007</p>
+            <p>1st Year</p>
+        </div>
+
+        <div class="profile-card">
+            <div class="profile-circle">AR</div>
+            <h3>Asha Rani</h3>
+            <p>B.Tech - IT</p>
+            <p>Roll No: 21IT1012</p>
+            <p>1st Year</p>
+        </div>
+
+        <div class="profile-card">
+            <div class="profile-circle">RK</div>
+            <h3>Rohit Kumar</h3>
+            <p>B.Tech - ECE</p>
+            <p>Roll No: 21EC1009</p>
+            <p>1st Year</p>
+        </div>
+
+    </div>
+
 </body>
 </html>
